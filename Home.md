@@ -1,5 +1,5 @@
 #Welcome to the Data-Generator wiki!
-Data-Generator is a services for creating and visualization data-set by user specification.
+Data Generator is a services for creating and visualization data-set by user specification.
 
 [Presentation](https://prezi.com/omf8xlbdxkpm/random-data-generate/)
 
