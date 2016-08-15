@@ -31,6 +31,6 @@ insert the JSON for creating data and press "Try it out!" button.
 
 **DataVisualization method**
 ![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/3.png)
-(The result path is <Server_Path>:<port>/LastRun/index.html) 
+The result path is <Server_Path>:<port>/LastRun/index.html
 ![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/4.png)
 
