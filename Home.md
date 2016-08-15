@@ -23,14 +23,14 @@ There are three type of Features:
 (http://commons.apache.org/proper/commons-math/userguide/distribution.html).
 
 ## How to use
-**create method** 
-![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/1.png)
-insert the JSON for creating data and press "Try it out!" button.
-(The result data path will be in the Response Body, under outputFile value.)
-![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/2.png)
+**create** method
+<br/>![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/1.png)
+<br/>insert the JSON for creating data and press "Try it out!" button.
+<br/>(The result data path will be in the Response Body, under outputFile value.)
+<br/>![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/2.png)
 
-**DataVisualization method**
-![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/3.png)
+**DataVisualization** method
+<br/>![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/3.png)
 <br/>(The result path is [Server_Path]:[port]/LastRun/index.html)
-![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/4.png)
+<br/>![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/4.png)
 
