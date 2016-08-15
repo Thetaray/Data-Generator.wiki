@@ -19,12 +19,13 @@ There are three type of containers:
 There are three type of Features:
 * DateFeature - 
 * StringFeature - 
-* DistributionFeature - according to those [distribution](http://commons.apache.org/proper/commons-math/userguide/distribution.html).
+* DistributionFeature - according to those [distribution]
+(http://commons.apache.org/proper/commons-math/userguide/distribution.html).
 
 ## How to use
 **create method** 
 ![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/1.png)
-insert the json for creating data and press "Try it out!" button.
+insert the JSON for creating data and press "Try it out!" button.
 (The result data path will be in the Response Body, under outputFile value.)
 ![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/2.png)
 
