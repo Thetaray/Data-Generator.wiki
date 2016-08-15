@@ -14,10 +14,22 @@ Data composed from Containers that every container belong to a specific cluster.
 There are three type of containers:
 * RegularContainer - composed from Features
 * SphereContainer - samples just on the mantle [TBD in the sphere implantation]
-* SobolContainer - the same sub pattern but with little change.
+* SobolContainer - the same subpattern but with little change.
 
 There are three type of Features:
 * DateFeature - 
 * StringFeature - 
 * DistributionFeature - according to those [distribution](http://commons.apache.org/proper/commons-math/userguide/distribution.html).
+
+## How to use
+**create method** 
+![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/1.png)
+insert the json for creating data and press "Try it out!" button.
+(The result data path will be in the Response Body, under outputFile value.)
+![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/2.png)
+
+**DataVisualization method**
+![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/3.png)
+(The result path is <Server_Path>:<port>/LastRun/index.html) 
+![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/4.png)
 
