@@ -33,4 +33,4 @@ There are three type of Features:
 <br/>![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/3.png)
 <br/>(The result path is [Server_Path]:[port]/LastRun/index.html)
 <br/>![](https://github.com/Thetaray/Data-Generator/blob/master/%20how%20to%20use/4.png)
-
+<br/>You can see examples of json input and the pic result in the Json Examples folder.
